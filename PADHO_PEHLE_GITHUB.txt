@@ -1,0 +1,100 @@
+PlayNext Tube - GitHub ke zariye APK banana aur phone me install karna
+=========================================================================
+(Isme Android Studio ki zarurat NAHI hai - GitHub ka apna computer
+app ko build karke APK bana dega, tum seedha download karke phone me
+install kar loge)
+
+
+STEP 1: GitHub account aur naya khaali repository
+----------------------------------------------------
+1. github.com pe jao, account nahi hai to free banao (sign up).
+2. Login karne ke baad, upar-right corner me "+" icon par click karo
+   > "New repository" chuno.
+3. "Repository name" me likho: playnext-tube
+4. "Public" ya "Private" - jo chaho chuno (Private rakhoge to bhi
+   koi dikkat nahi, sab free hai).
+5. Neeche "Add a README file" ka checkbox TICK MAT KARO (khaali
+   rehne do).
+6. "Create repository" button dabao.
+
+
+STEP 2: ZIP extract karo aur files upload karo
+----------------------------------------------------
+1. Jo ZIP maine di hai usko apne PC me kahin extract karo
+   (right-click > Extract All).
+2. Jo naya repository abhi bana (empty wala page khula hoga), usme
+   ek link milega jahan likha hoga "uploading an existing file" -
+   us par click karo.
+3. Apne extracted folder ke ANDAR jo bhi hai (build.gradle,
+   settings.gradle, gradle.properties, app folder, .github folder,
+   .gitignore, ye file bhi) - SAB select karke yahan drag-and-drop
+   karo ya "choose your files" se select karo.
+
+   *** BAHUT ZARURI ***: ".github" naam ka ek folder bhi hai jisme
+   workflow file hai - ye "." (dot) se shuru hota hai isliye kabhi
+   kabhi File Explorer me chhupa rehta hai. Pehle Windows File
+   Explorer me "View" > "Show" > "Hidden items" ON kar lena, taaki
+   ye .github folder bhi dikhe aur tum usko bhi select karke upload
+   kar sako. Agar ye folder upload nahi hua to APK apne aap nahi
+   banega.
+
+4. Sab upload hone ke baad niche "Commit changes" (green button)
+   dabao.
+
+
+STEP 3: APK apne aap banne dena
+----------------------------------
+1. Repository ke upar wale menu me "Actions" tab pe click karo.
+2. "Build PlayNext Tube APK" naam ka ek workflow chalu dikhega
+   (pehle se apne aap shuru ho chuka hoga, upload karte hi).
+3. 2-5 minute intezaar karo. Jab uske aage ✅ (hara sahi ka nishan)
+   aa jaye, matlab APK ban gaya.
+   (Agar galti se ❌ laal nishan aaye, to us run ke andar jaake
+   "assembleDebug" step ka error mujhe copy-paste karke bhej dena,
+   main theek kar dunga)
+
+
+STEP 4: APK download karo
+------------------------------
+1. Jis workflow run pe ✅ laga hai, usi par click karo (run khulega).
+2. Sabse niche "Artifacts" section milega, jisme ek file dikhegi:
+   "PlayNextTube-debug-apk"
+3. Usko click/tap karke download karo - ek ZIP file aayegi.
+4. Us ZIP ko extract karo - andar "app-debug.apk" milega. YAHI
+   wo file hai jo phone me install karni hai.
+
+
+STEP 5: APK phone me install karo
+--------------------------------------
+1. Us "app-debug.apk" file ko apne phone tak pahunchao - koi bhi
+   tarika chalega: khud ko WhatsApp/Telegram pe bhej do, Google
+   Drive me upload karke phone se download kar lo, ya USB cable se
+   PC se phone me seedha copy kar do (Downloads folder me).
+2. Phone ke File Manager / Downloads me jaake us .apk file par
+   tap karo.
+3. Pehli baar "Install blocked" ya "For your security, your phone
+   is not allowed..." jaisa warning aayega - ghabrana nahi, ye
+   normal hai kyunki ye Play Store se nahi hai. "Settings" button
+   dabao, "Allow from this source" ko ON karo, phir wapas jaake
+   "Install" dabao.
+4. App install ho jayegi - home screen pe "PlayNext Tube" icon
+   milega (laal skip-next wala icon).
+
+
+STEP 6: Ek zaruri setting (install karte hi karna)
+-------------------------------------------------------
+Phone Settings > Apps > PlayNext Tube > Battery
+> "Unrestricted" ya "No restrictions" chuno.
+(Kuch phone me ye "Battery optimization" list ke andar milta hai)
+
+Isse screen-off hone par bhi audio/video rukega nahi.
+
+
+BAAD ME AGAR KUCH BADALNA HO (bonus, bina Android Studio ke)
+------------------------------------------------------------------
+Agar kabhi "inject.js" ya koi aur file update karni ho (jaise main
+koi fix dunga), to tumhe Android Studio dobara kholne ki zarurat
+NAHI - seedha GitHub.com par apne repo me jaake us file ke paas
+"pencil" (✏️) edit icon par click karo, naya content paste karo,
+"Commit changes" dabao - "Actions" tab khud naya APK bana dega,
+Step 4-5 dobara karke naya APK phone me daal dena.
