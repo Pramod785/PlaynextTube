@@ -1,0 +1,34 @@
+name: Build PlayNext Tube APK
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code checkout karo
+        uses: actions/checkout@v4
+
+      - name: Java 17 setup karo
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Gradle wrapper banao (version 8.7)
+        run: gradle wrapper --gradle-version 8.7
+
+      - name: Gradle wrapper ko run karne layak banao
+        run: chmod +x ./gradlew
+
+      - name: Debug APK build karo
+        run: ./gradlew assembleDebug --stacktrace
+
+      - name: APK ko upload karo
+        uses: actions/upload-artifact@v4
+        with:
+          name: PlayNextTube-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
